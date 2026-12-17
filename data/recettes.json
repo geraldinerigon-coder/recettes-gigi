@@ -146,6 +146,15 @@
     "source": "Les desserts qui me font craquer de Christophe Michalak, 2010"
   },
   {
+    "id": "pain-graines-sans-gluten",
+    "titre": "Pain aux graines sans gluten",
+    "url": "pain-graines-sans-gluten.html",
+    "image": "images/pain-graines-sans-gluten1.jpg",
+    "categorie": ["Sans Gluten", "SansGluten", "Pain", "Végétarien"],
+    "date": "2026-12-17",
+    "source": "thecheftomy (Instagram)"
+  },
+  {
     "id": "pain-riz-basmati-sans-gluten",
     "titre": "Pain sans gluten au riz basmati",
     "categorie": [
