@@ -26,6 +26,15 @@
     "url": "recettes/bouillon-volaille.html"
   },
   {
+    "id": "brandade-morue",
+    "titre": "Brandade de morue",
+    "url": "brandade-morue.html",
+    "image": "images/brandade1.jpg",
+    "categorie": ["Plats", "Poisson"],
+    "date": "2026-12-17",
+    "source": "Sophie Rigon"
+  },
+  {
     "titre": "Cake Lenôtre",
     "url": "cake-lenotre.html",
     "image": "images/cake-lenotre1.jpg",
